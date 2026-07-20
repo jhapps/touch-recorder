@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="Touch Recorder — Android auto-tap and macro recorder. Record taps, swipes, gestures and replay them at any speed. No root, no computer needed.">
-  <meta name="theme-color" content="#272727">
+  <meta name="description" content="Touch Recorder automates repetitive Android taps and swipes, now with human-like Natural Playback. No root, no computer needed.">
+  <meta name="theme-color" content="#0D0C0F">
   <meta name="color-scheme" content="dark">
 
   <title>Touch Recorder — Auto-tap &amp; Macro Recorder for Android</title>
@@ -51,601 +51,311 @@
 
 <a id="top"></a>
 
-<!-- ============================================================
-     Appbar — minimal, mono spec mark left, single CTA right
-     ============================================================ -->
 <header class="appbar" role="banner">
   <div class="shell appbar-row">
-    <a class="appbar-mark" href="#top" aria-label="Touch Recorder home">
-      <span>TR · §00</span>
-      <span class="name"><span class="blue">Touch</span> <span class="red">Recorder</span></span>
-    </a>
+    <a class="appbar-mark" href="#top" aria-label="Touch Recorder home">Touch Recorder</a>
     <a class="appbar-cta"
        href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
        target="_blank" rel="noopener">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22" aria-hidden="true">
-        <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z"/>
+        <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z">
       </svg>
       Get on Play
     </a>
   </div>
 </header>
 
-<!-- ============================================================
-     §00 Hero — wordmark + Pixel-bezel screenshot + spec sheet
-     ============================================================ -->
-<section class="hero">
-  <div class="shell hero-grid">
+<main>
 
-    <div class="hero-copy fade-up">
-      <div class="spec hero-spec-top">
-        <span><strong>§00</strong> · index</span>
-        <span>v2.0.0-beta-2</span>
-        <span>android 7.0+</span>
+  <section class="hero" id="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker">No root &middot; No PC &middot; Android 7.0+ &middot; 500,000+ installs</p>
+        <h1 class="hero-h1">Turn any Android gesture into a repeatable macro.</h1>
+        <p class="lede hero-lede">Capture a tap, swipe, or multi-step sequence a single time, then replay it as many times as you need, at any speed, on any app.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary"
+             href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
+             target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22" aria-hidden="true">
+              <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z">
+            </svg>
+            Get on Google Play
+          </a>
+        </div>
       </div>
-      <h1 class="wordmark">
-        <span class="blue">Touch</span>
-        <span class="red">Recorder</span>
-      </h1>
-      <p class="hero-tagline">
-        Record once. Replay forever.
-      </p>
-      <div class="hero-ctas">
-        <a class="cta-primary"
+      <div class="hero-art">
+        <img src="shot-01-record.webp"
+             width="1080" height="1920"
+             alt="An idle-tapper game screen mid-recording, with the floating record overlay and a 00:02 elapsed timer on top"
+             loading="eager" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-red" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-red" id="replay">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-02-replay.webp"
+             width="1080" height="1920"
+             alt="Saved-script list screen showing two saved scripts named Dragon Realm Script and Draw Smiley Face, plus an Add script button"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Saved scripts</p>
+        <h2 class="band-h2"><span>Every recording becomes a script</span> <span class="accent-line">you can replay anytime, unlimited times.</span></h2>
+        <div class="rule"></div>
+        <p>Each recording is saved to a script list with its own name and timestamp. Tap play to run it again, edit it, or start a fresh recording &mdash; the list stays put between sessions and holds up to 1,000 scripts.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange reverse" id="natural-playback">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-03-natural-playback.webp"
+             width="1080" height="1920"
+             alt="Natural Playback settings screen with overall intensity set to 6 of 10 labeled Natural, four live readouts for tap spread, timing, extra pauses and gesture length, and a scatter preview plot comparing recorded and humanized taps"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Natural Playback &middot; free randomizer</p>
+        <h2 class="band-h2"><span>Natural Playback varies every tap</span> <span class="accent-line">so replays never look identical.</span></h2>
+        <div class="rule"></div>
+        <p>Natural Playback is a built-in randomizer: it randomizes where each tap lands, adds a random delay before the next one, and varies the interval between gestures, so every replay reads as human-like instead of robotic. A master toggle and a single Overall intensity slider, 0&ndash;10, named Off, Light, Natural, Strong, and Heavy, control how much variation gets randomized in.</p>
+        <p>Four live readouts show what the slider is doing: tap spread in dp, timing in ms, extra pauses as a percent, and gesture length as a percent. A Preview panel with Scatter and Simulate tabs plots recorded taps and swipes next to the humanized version before you commit.</p>
+        <p>Overall intensity is free for everyone. Splitting the randomizer into four independent dials &mdash; tap position, timing, press &amp; swipe length, and swipe shape &mdash; is a Premium fine-tuning option for anyone who wants tighter control over how human-like the replay feels.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange" id="merge">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-05-merge.webp"
+             width="1080" height="1920"
+             alt="Merge editor combining two saved scripts into one routine named Script Combination, with loop mode, per-script speed and delay settings, and a '2 to 1 scripts merged' confirmation callout"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Merge scripts</p>
+        <h2 class="band-h2"><span>Combine several short recordings</span> <span class="accent-line">into one ordered routine you build once.</span></h2>
+        <div class="rule"></div>
+        <p>Pick loop mode &mdash; a fixed count or infinite &mdash; and set a default speed and delay applied to every script in the merge. Reorder the steps by drag, then save. The result plays back as a single script, same as any other recording.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange reverse" id="live-control">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-06-live-control.webp"
+             width="1080" height="1920"
+             alt="Speed sheet open over a live home screen, showing a playback speed slider set to 1x with a range from 0.25x to 20x"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Live control</p>
+        <h2 class="band-h2"><span>Change playback speed</span> <span class="accent-line">from 0.25x up to 20x, without stopping the script.</span></h2>
+        <div class="rule"></div>
+        <p>A floating control sits on top of whatever's running underneath &mdash; a game, a browser, another app. Drag it anywhere, tap it to open Play, Stop, Edit, or switch back to recording. Speed changes apply on the next dispatch, no restart.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-amber" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-amber" id="app-aware">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-04-app-aware.webp"
+             width="1080" height="1920"
+             alt="Touch timeline screen grouped by app, showing a Chrome step group with a callout reading 'Fires only when Chrome opens'"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="vip-chip">VIP feature</p>
+        <p class="kicker">App-Aware Playback</p>
+        <h2 class="band-h2"><span>Touch Recorder waits</span> <span class="accent-line">for the right app to open before it taps.</span></h2>
+        <div class="rule"></div>
+        <p>Tag any step to a specific app. Playback pauses until that app is in front and loaded, then continues &mdash; and stops the run if the app never shows up. The Touch timeline lists every step grouped by the app it was captured in, so you can see and edit the app-lock per step.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-amber" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-amber reverse" id="safety">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-07-safety.webp"
+             width="1080" height="1920"
+             alt="Auto-stop conditions screen listing No Internet Connection, Battery Level, and Screen Off cards, each labeled PRO with None, Stop, and Stop plus Lock options"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="vip-chip">VIP feature</p>
+        <p class="kicker">Playback safety</p>
+        <h2 class="band-h2"><span>Auto-stop rules protect the phone</span> <span class="accent-line">on low battery, lost connection, or a dark screen.</span></h2>
+        <div class="rule"></div>
+        <p>Three independent conditions, each with the same three choices &mdash; None, Stop, or Stop + Lock: no internet connection, battery below a percentage you set, and screen off. A status strip on screen shows which rules are armed and the live battery reading while a script runs unattended.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-neutral" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="section text-section" id="features">
+    <div class="shell text-shell">
+      <div class="text-head">
+        <p class="kicker">Full feature list</p>
+        <h2 class="section-h2">Everything else in the build.</h2>
+      </div>
+      <div class="text-body">
+        <ul class="feat-list">
+          <li>Records taps, swipes, and multi-step gesture sequences with one finger, via Accessibility.</li>
+          <li>Each recording stores its own playback speed and wait-between-repeats in a local database on the device.</li>
+          <li>Adjust speed &mdash; 0.25x to 20x &mdash; and repeat count live, mid-playback, with no restart.</li>
+          <li>Floating controls (Play, Stop, Edit, switch to record) stay on top of any app: 48dp targets, drag anywhere.</li>
+          <li>Live tap-count and elapsed-time readout, plus a built-in routine-length calculator.</li>
+          <li>Script catalog holds up to 1,000 saved recordings and merged routines.</li>
+          <li>Runs on the Android Accessibility dispatch API &mdash; the only way to inject touches without root on stock Android.</li>
+          <li>Recordings never leave the device. No gesture data is uploaded or sold.</li>
+          <li>Dark theme throughout, with a short onboarding tour on first run only.</li>
+          <li>Notification shows recording or playback status, as required on Android 13 and up.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section text-section" id="premium">
+    <div class="shell text-shell">
+      <div class="text-head">
+        <p class="kicker">Premium</p>
+        <h2 class="section-h2">Premium</h2>
+        <p class="lede">Free build runs with ads. Premium adds smart stop rules that protect the phone, App-Aware Playback, fine-tuned Natural Playback, and removes every ad in the app.</p>
+        <div class="premium-tiers" aria-label="Premium plans">
+          <span>Weekly</span>
+          <span>Monthly</span>
+          <span>Yearly</span>
+          <span>Lifetime</span>
+        </div>
+      </div>
+      <div class="text-body">
+        <ul class="feat-list">
+          <li>Stop on low battery, when offline, or when the screen turns off &mdash; each with an optional screen-lock.</li>
+          <li>On-screen status strip showing which stop rules are active and the live battery reading.</li>
+          <li>App-Aware Playback: tag steps to apps, wait for load, stop on no-show.</li>
+          <li>Touch timeline: see and edit every step, grouped by the app it was captured in.</li>
+          <li>Fine-tune Natural Playback across four independent 0&ndash;10 dials instead of one combined slider.</li>
+          <li>No ads anywhere &mdash; every banner, interstitial, and rewarded prompt removed.</li>
+        </ul>
+        <p class="fine-print">Subscriptions renew through Google Play &mdash; cancel any time in Play Store &rsaquo; Subscriptions. Lifetime is a one-time purchase, no renewal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section text-section" id="permissions">
+    <div class="shell text-shell">
+      <div class="text-head">
+        <p class="kicker">Permissions</p>
+        <h2 class="section-h2">What gets asked, and why.</h2>
+        <p class="lede">Recordings stay on the device. No data sale. Network calls are limited to ads and billing.</p>
+      </div>
+      <div class="text-body">
+        <ul class="perms">
+          <li class="perm">
+            <span class="perm-name">Accessibility</span>
+            <span class="perm-desc">Lets the app dispatch taps for you.</span>
+            <span class="perm-why">Required for non-rooted touch dispatch. No alternative on stock Android.</span>
+          </li>
+          <li class="perm">
+            <span class="perm-name">Display over other apps</span>
+            <span class="perm-desc">So the floating controls sit on top of your game or app.</span>
+            <span class="perm-why">TYPE_APPLICATION_OVERLAY. 48dp circles. Drag-positioned.</span>
+          </li>
+          <li class="perm">
+            <span class="perm-name">Notifications</span>
+            <span class="perm-desc">Shows a small status while a recording is playing.</span>
+            <span class="perm-why">Foreground-service notification. Required by Android 13+.</span>
+          </li>
+          <li class="perm gold">
+            <span class="perm-name">Device Admin <em>optional</em></span>
+            <span class="perm-desc">Used only with the &quot;stop and lock&quot; rule (Premium).</span>
+            <span class="perm-why">Locks screen via DevicePolicyManager when a stop rule fires.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section text-section" id="whats-new">
+    <div class="shell">
+      <p class="kicker">What's new</p>
+      <h2 class="section-h2">What's new in v2.4.1.</h2>
+      <p class="lede">v2.4.1 is a stability release. It fixes a crash that could happen right as a recording started, and a separate crash that could occur during playback of a merged script.</p>
+      <p class="lede">v2.4.0 shipped the bigger update: Natural Playback, the human-like tap variation described above, plus a cleaner, simplified playback menu.</p>
+    </div>
+  </section>
+
+  <div class="horizon accent-red" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band final accent-red" id="install">
+    <div class="band-grid final-grid">
+      <div class="poster-col">
+        <img src="shot-08-get-started.webp"
+             width="1080" height="1920"
+             alt="Touch Recorder app icon above an Install free button and the line 'No root, No PC, Android 7+'"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Install</p>
+        <h2 class="band-h2"><span>Install Touch Recorder free</span> <span class="accent-line">and start automating taps today.</span></h2>
+        <div class="rule"></div>
+        <p>Free, with optional Premium. Android 7.0 and up.</p>
+        <a class="btn-primary"
            href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
            target="_blank" rel="noopener">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22" aria-hidden="true">
-            <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z"/>
+            <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z">
           </svg>
           Get on Google Play
         </a>
-        <a class="cta-link" href="#how">How it works</a>
       </div>
     </div>
+  </section>
 
-    <div class="hero-art fade-up pulse-once">
-      <div class="phone" role="img" aria-label="Touch Recorder Record Mode screen">
-        <img src="raw-record.png"
-             alt=""
-             loading="eager"
-             decoding="async">
-      </div>
-    </div>
+</main>
 
-    <aside class="hero-spec-side fade-up" aria-hidden="true">
-      <div>
-        <div class="label">§ subject</div>
-        <div class="value">recording session</div>
-      </div>
-      <div>
-        <div class="label">§ stats</div>
-        <div class="meta">
-          n=1,247 taps<br>
-          t=4.2 s · loop ×∞<br>
-          stop on battery &lt; 20 %
-        </div>
-      </div>
-      <div>
-        <div class="label">§ device</div>
-        <div class="meta">
-          android 7.0+<br>
-          accessibility: granted<br>
-          overlay: granted
-        </div>
-      </div>
-    </aside>
-
-  </div>
-</section>
-
-<!-- ============================================================
-     §01 Three feature posters — single big subject each
-     ============================================================ -->
-<section class="section" id="features-poster">
-  <div class="shell">
-    <header class="section-head fade-up">
-      <span class="spec"><strong>§01</strong> · three things it does well</span>
-      <h2>Record. Merge. Replay anywhere on top.</h2>
-      <p class="lede">
-        Three primary surfaces. Each replaces a chore you used to do with your thumb.
-      </p>
-    </header>
-
-    <div class="posters">
-
-      <article class="poster fade-up">
-        <div class="poster-art">
-          <div class="phone" role="img" aria-label="Recording-list screen: saved macros with names and replay settings">
-            <img src="raw-list.png" alt="" loading="lazy" decoding="async">
-          </div>
-        </div>
-        <div class="poster-copy">
-          <span class="spec"><strong>§01.1</strong> · capture</span>
-          <h3>Records any one-finger gesture.</h3>
-          <p>
-            Taps, swipes, multi-step sequences. Each recording saved
-            with name, playback speed, and wait between repeats.
-          </p>
-          <div class="poster-meta">
-            <span><b>input</b> 1-finger</span>
-            <span><b>storage</b> Room db</span>
-            <span><b>privacy</b> on-device</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="poster flip fade-up">
-        <div class="poster-art">
-          <div class="phone" role="img" aria-label="Merge-script screen: stitching multiple recordings into one routine">
-            <img src="raw-merge.png" alt="" loading="lazy" decoding="async">
-          </div>
-        </div>
-        <div class="poster-copy">
-          <span class="spec"><strong>§01.2</strong> · compose</span>
-          <h3>Stitches short recordings into long routines.</h3>
-          <p>
-            Per-step playback speed. Per-step wait. Reorder by drag.
-            Build a long routine once, replay forever.
-          </p>
-          <div class="poster-meta">
-            <span><b>steps</b> n ≥ 1</span>
-            <span><b>order</b> drag</span>
-            <span><b>per-step</b> speed · wait</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="poster fade-up">
-        <div class="poster-art">
-          <div class="phone" role="img" aria-label="Floating control buttons sitting on top of another app">
-            <img src="raw-overlay.png" alt="" loading="lazy" decoding="async">
-          </div>
-        </div>
-        <div class="poster-copy">
-          <span class="spec"><strong>§01.3</strong> · overlay</span>
-          <h3>Floats four buttons on top of any app.</h3>
-          <p>
-            Play. Stop. Edit. Switch back to recording. 48dp,
-            drag-anywhere, always reachable. Above games, browsers,
-            anything.
-          </p>
-          <div class="fw-strip" aria-hidden="true">
-            <span class="fw-circle">▶</span>
-            <span class="fw-circle">■</span>
-            <span class="fw-circle">✎</span>
-            <span class="fw-circle">⇆</span>
-            <span class="label">FW-Play · FW-Stop · FW-Edit · FW-Switch · 48dp · always-on-top</span>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     §02 How it works — three steps, asymmetric
-     ============================================================ -->
-<section class="section" id="how">
-  <div class="shell">
-    <header class="section-head fade-up">
-      <span class="spec"><strong>§02</strong> · how it works</span>
-      <h2>Record once, replay forever.</h2>
-      <p class="lede">Three steps. Same loop you see in the icon.</p>
-    </header>
-
-    <ol class="steps">
-      <li class="step fade-up">
-        <div class="num">01 / record</div>
-        <h3><span class="accent-blue">Record.</span></h3>
-        <p>Tap, swipe, drag. Touch Recorder watches via Accessibility and saves the gesture stream.</p>
-      </li>
-      <li class="step fade-up">
-        <div class="num">02 / tweak</div>
-        <h3>Tweak.</h3>
-        <p>Pick speed, repeats, wait between runs. Change any of them mid-playback. No restart.</p>
-      </li>
-      <li class="step fade-up">
-        <div class="num">03 / replay</div>
-        <h3><span class="accent-red">Replay.</span></h3>
-        <p>Hit Play. Floating controls stay on top of any app. Stop or jump back to record in one tap.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============================================================
-     §03 Full feature list — typographic, no icons, no chevrons
-     ============================================================ -->
-<section class="section" id="features">
-  <div class="shell">
-    <header class="section-head fade-up">
-      <span class="spec"><strong>§03</strong> · full feature list</span>
-      <h2>Everything in the build.</h2>
-    </header>
-
-    <ol class="feat-list">
-
-      <li class="feat fade-up">
-        <span class="feat-num">§03.1</span>
-        <div>
-          <h3>Live tap-count and elapsed-time HUD.</h3>
-          <p>Counter ticks while recording or replaying. Built-in routine-length calculator estimates total runtime.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>readout</b> taps · seconds<br>
-          <b>calc</b> total = Σ(step) × repeats
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§03.2</span>
-        <div>
-          <h3>Adjust speed and wait without stopping.</h3>
-          <p>Live changes apply on next dispatch. No flicker, no restart, no re-arming the recording.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>apply</b> next dispatch<br>
-          <b>flicker</b> none
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§03.3</span>
-        <div>
-          <h3>Polished dark theme. Onboarding tour.</h3>
-          <p>Rebuilt from the ground up in v2. Faster recording engine. Spotlight tour walks you through first-run.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>theme</b> Material 3 dark<br>
-          <b>tour</b> first-run only
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§03.4</span>
-        <div>
-          <h3>Saved settings per recording.</h3>
-          <p>Each recording remembers its own playback speed and wait. Replay exactly as recorded — or change before saving.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>scope</b> per recording<br>
-          <b>storage</b> Room db
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§03.5</span>
-        <div>
-          <h3>No root. No PC. No telemetry on your gestures.</h3>
-          <p>Recordings stay on the device. Accessibility dispatch is the only way to make this work without root — that's the platform, not a design choice.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>data</b> on-device only<br>
-          <b>net</b> ads + billing only
-        </aside>
-      </li>
-
-    </ol>
-  </div>
-</section>
-
-<!-- ============================================================
-     §04 Premium — gold lives only here
-     ============================================================ -->
-<section class="premium" id="premium">
-  <div class="shell premium-inner">
-    <header class="section-head premium-head fade-up">
-      <span class="spec"><strong>§04</strong> · premium</span>
-      <h2 class="premium-mark">Premium</h2>
-      <p class="premium-lede">
-        Free build runs with ads. Premium adds smart stop rules
-        that protect the phone, and removes every ad in the app.
-      </p>
-      <div class="premium-tiers" aria-label="Premium plans">
-        <span>weekly</span>
-        <span>monthly</span>
-        <span>yearly</span>
-        <span>lifetime</span>
-      </div>
-    </header>
-
-    <div class="premium-grid">
-
-      <ol class="premium-rules fade-up">
-        <li class="premium-rule">
-          <span class="rid">R-01</span>
-          <div>
-            <h4>Stop on low battery.</h4>
-            <p>Set a battery percentage. Playback halts when the phone drops below it.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-02</span>
-          <div>
-            <h4>Stop when offline.</h4>
-            <p>Playback halts the moment the network goes down.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-03</span>
-          <div>
-            <h4>Stop and lock.</h4>
-            <p>When a stop rule fires, the screen also locks.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-04</span>
-          <div>
-            <h4>On-screen status strip.</h4>
-            <p>A condition strip shows which rules are active and the live battery reading.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-05</span>
-          <div>
-            <h4>App-Aware Playback.</h4>
-            <p>Tag touches to specific apps. Playback waits for the right app to appear and load before tapping. Stops if the app never shows up.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-06</span>
-          <div>
-            <h4>Touch timeline.</h4>
-            <p>Open any recording on a timeline. See each step with the app it was captured in. Tweak wait time or app-lock for any single step.</p>
-          </div>
-        </li>
-        <li class="premium-rule">
-          <span class="rid">R-07</span>
-          <div>
-            <h4>No ads, anywhere.</h4>
-            <p>Every banner, interstitial, and rewarded prompt — gone.</p>
-          </div>
-        </li>
-      </ol>
-
-      <div class="fade-up premium-art">
-
-        <div class="premium-figures">
-          <figure class="premium-figure">
-            <div class="phone" role="img" aria-label="Playback Safety screen — stop on offline or low battery, optional screen lock">
-              <img src="raw-premium.png" alt="" loading="lazy" decoding="async">
-            </div>
-            <figcaption><b>Playback Safety</b><br><span>R-01 → R-04</span></figcaption>
-          </figure>
-
-          <figure class="premium-figure">
-            <div class="phone" role="img" aria-label="Touch Timeline screen — per-step app lock and wait tuning">
-              <img src="raw-timeline.png" alt="" loading="lazy" decoding="async">
-            </div>
-            <figcaption><b>Touch Timeline</b><br><span>R-05 → R-06</span></figcaption>
-          </figure>
-        </div>
-
-        <p class="premium-note">
-          Subscriptions renew through Google Play —
-          cancel any time in Play Store › Subscriptions.
-          Lifetime is a one-time purchase, no renewal.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     §05 Changelog — v2.0.0-beta-2 what's new
-     ============================================================ -->
-<section class="section" id="changelog">
-  <div class="shell">
-    <header class="section-head fade-up">
-      <span class="spec"><strong>§05</strong> · what's new</span>
-      <h2>v2.0.0-beta-2 — fully rebuilt + show taps.</h2>
-      <p class="lede">
-        Smarter playback, sharper design, sturdier recording. Now with on-screen tap and swipe feedback. Currently on Open Testing.
-      </p>
-    </header>
-
-    <ol class="feat-list">
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.1</span>
-        <div>
-          <h3>App-Aware Playback. <em>(Premium)</em></h3>
-          <p>Waits for the right app to load before tapping. Stops if the app never shows up.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>scope</b> per-step app tag<br>
-          <b>fallback</b> stop on no-show
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.2</span>
-        <div>
-          <h3>Touch timeline. <em>(Premium)</em></h3>
-          <p>See every step with the app it was captured in. Tweak wait time or app-lock per step.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>view</b> per-step timeline<br>
-          <b>edit</b> wait · app-lock
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.3</span>
-        <div>
-          <h3>Polished dark mode, cleaner home screen.</h3>
-          <p>Material 3 surfaces. Recording engine rebuilt from scratch in v2.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>theme</b> Material 3 dark<br>
-          <b>engine</b> v2 rebuild
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.4</span>
-        <div>
-          <h3>Faster, more reliable recording and playback.</h3>
-          <p>Cold-start race fixed. Watchdog hardened. Foreground-service lifecycle audit-pinned.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>cold-start</b> race fix<br>
-          <b>watchdog</b> hardened
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.5</span>
-        <div>
-          <h3>New consent screen. Quick onboarding tour.</h3>
-          <p>UMP consent for EU/UK/Switzerland. First-run spotlight tour walks you through the basics.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>consent</b> UMP<br>
-          <b>tour</b> first-run only
-        </aside>
-      </li>
-
-      <li class="feat fade-up">
-        <span class="feat-num">§05.6</span>
-        <div>
-          <h3>Show taps during playback. <em>(New in v2.0.0-beta-2)</em></h3>
-          <p>Tap rings and swipe trails on screen as your script runs. On-screen labels for Back, Home, and Recent apps too. Toggle in Settings.</p>
-        </div>
-        <aside class="feat-aside">
-          <b>scope</b> playback overlay<br>
-          <b>default</b> off · opt-in
-        </aside>
-      </li>
-
-    </ol>
-
-    <p class="lede" style="margin-top: clamp(28px, 4vw, 40px);">
-      Beta — email <a href="mailto:jhapps.touchrepeat@gmail.com">jhapps.touchrepeat@gmail.com</a> if anything's off. Thanks for testing.
-    </p>
-  </div>
-</section>
-
-<!-- ============================================================
-     §06 Permissions — plain bordered table, no icons
-     ============================================================ -->
-<section class="section" id="permissions">
-  <div class="shell">
-    <header class="section-head fade-up">
-      <span class="spec"><strong>§06</strong> · permissions</span>
-      <h2>What gets asked, and why.</h2>
-      <p class="lede">Recordings stay on the device. No data sale. Network calls are limited to ads and billing.</p>
-    </header>
-
-    <ul class="perms">
-      <li class="perm fade-up">
-        <span class="perm-name">Accessibility</span>
-        <span class="perm-desc">Lets the app dispatch taps for you.</span>
-        <span class="perm-why">Required for non-rooted touch dispatch. No alternative on stock Android.</span>
-      </li>
-      <li class="perm fade-up">
-        <span class="perm-name">Display over other apps</span>
-        <span class="perm-desc">So the floating controls sit on top of your game or app.</span>
-        <span class="perm-why">TYPE_APPLICATION_OVERLAY. 48dp circles. Drag-positioned.</span>
-      </li>
-      <li class="perm fade-up">
-        <span class="perm-name">Notifications</span>
-        <span class="perm-desc">Shows a small status while a recording is playing.</span>
-        <span class="perm-why">Foreground-service notification. Required by Android 13+.</span>
-      </li>
-      <li class="perm gold fade-up">
-        <span class="perm-name">Device Admin <em>optional</em></span>
-        <span class="perm-desc">Used only with the "stop and lock" rule (Premium).</span>
-        <span class="perm-why">Locks screen via DevicePolicyManager when a stop rule fires.</span>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============================================================
-     §07 Final CTA
-     ============================================================ -->
-<section class="final" id="install">
-  <div class="shell">
-    <span class="spec fade-up"><strong>§07</strong> · install</span>
-    <h2 class="final-mark fade-up">
-      Get <span class="blue">Touch</span> <span class="red">Recorder</span>
-    </h2>
-    <p class="final-lede fade-up">
-      Free, with optional Premium. Android 7.0 and up.
-    </p>
-    <div class="final-cta-row fade-up">
-      <a class="cta-primary"
-         href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
-         target="_blank" rel="noopener">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22" aria-hidden="true">
-          <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z"/>
-        </svg>
-        Get on Google Play
-      </a>
-      <a class="cta-link" href="privacy.html">Privacy</a>
-      <a class="cta-link" href="terms.html">Terms</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     Footer
-     ============================================================ -->
 <footer class="footer" role="contentinfo">
   <div class="shell">
     <nav class="footer-row" aria-label="Footer">
       <a href="index.html">home</a>
-      <span class="sep">·</span>
+      <span class="sep">&middot;</span>
       <a href="privacy.html">privacy</a>
-      <span class="sep">·</span>
+      <span class="sep">&middot;</span>
       <a href="terms.html">terms</a>
-      <span class="sep">·</span>
+      <span class="sep">&middot;</span>
       <a href="delete-my-data.html">delete my data</a>
-      <span class="sep">·</span>
+      <span class="sep">&middot;</span>
       <a href="mailto:jhapps.touchrepeat@gmail.com">contact</a>
-      <span class="sep">·</span>
+      <span class="sep">&middot;</span>
       <a href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat" target="_blank" rel="noopener">play store</a>
     </nav>
-    <div class="footer-copy">© <span id="tr-year">2026</span> J&amp;H Apps · v2.0.0-beta-2 · build 86</div>
+    <div class="footer-copy">&copy; <span id="tr-year">2026</span> J&amp;H Apps &middot; v2.4.1</div>
   </div>
 </footer>
 
-<!-- ============================================================
-     Sticky bottom install pill — mobile only
-     ============================================================ -->
-<a class="install-fab"
-   href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
-   target="_blank" rel="noopener"
-   aria-label="Install Touch Recorder from Google Play">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22" aria-hidden="true">
-    <path fill="currentColor" d="M0.5 1.2v19.6c0 0.4 0.2 0.7 0.5 0.9l11.1-10.7L1 0.3C0.7 0.5 0.5 0.8 0.5 1.2zM14.6 8.2L3.4 1.7l9.7 9.3L14.6 8.2zM18.7 9.6L15.6 7.8 13.7 11l1.9 3.2 3.1-1.8C19.7 12 19.7 10 18.7 9.6zM3.4 20.3l11.2-6.5-1.5-1.8L3.4 20.3z"/>
-  </svg>
-  <span>Install free</span>
-  <span class="tag">§00</span>
-</a>
-
 <script>
   document.getElementById("tr-year").textContent = new Date().getFullYear();
-
-  (function() {
-    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || !("IntersectionObserver" in window)) {
-      document.querySelectorAll(".fade-up").forEach(function(el){ el.classList.add("in"); });
-      return;
-    }
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) {
-          e.target.classList.add("in");
-          io.unobserve(e.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    document.querySelectorAll(".fade-up").forEach(function(el){ io.observe(el); });
-  })();
 </script>
 
 </body>
