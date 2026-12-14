@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="Touch Recorder automates repetitive Android taps and swipes, now with human-like Natural Playback. No root, no computer needed.">
+  <meta name="description" content="Touch Recorder automates repetitive Android taps and swipes. Version 3.0 brings a fresh design, one search, and tablet layouts. No root, no computer needed.">
   <meta name="theme-color" content="#0D0C0F">
   <meta name="color-scheme" content="dark">
 
@@ -21,7 +21,7 @@
   <meta property="og:image" content="https://jhapps.github.io/touch-recorder/touch-recorder-banner.png">
   <meta property="og:image:width" content="1080">
   <meta property="og:image:height" content="1920">
-  <meta property="og:image:alt" content="Touch Recorder — Replay forever, record once. Auto-tap demo screen.">
+  <meta property="og:image:alt" content="Touch Recorder, redesigned: the v3.0.0 Home screen with search, your plan, and Record script.">
   <meta property="og:image:type" content="image/png">
   <meta property="og:url" content="https://jhapps.github.io/touch-recorder/">
   <meta property="og:site_name" content="Touch Recorder">
@@ -31,7 +31,7 @@
   <meta name="twitter:title" content="Touch Recorder — Auto-tap &amp; Macro Recorder">
   <meta name="twitter:description" content="Record taps and replay them at any speed. No root, no computer needed.">
   <meta name="twitter:image" content="https://jhapps.github.io/touch-recorder/touch-recorder-banner.png">
-  <meta name="twitter:image:alt" content="Touch Recorder — Replay forever, record once. Auto-tap demo screen.">
+  <meta name="twitter:image:alt" content="Touch Recorder, redesigned: the v3.0.0 Home screen with search, your plan, and Record script.">
 
   <script type="application/ld+json">
   {
@@ -86,9 +86,9 @@
         </div>
       </div>
       <div class="hero-art">
-        <img src="shot-01-record.webp"
+        <img src="shot-v3-02-record.webp"
              width="1080" height="1920"
-             alt="An idle-tapper game screen mid-recording, with the floating record overlay and a 00:02 elapsed timer on top"
+             alt="A game screen during a recording, with the floating record window and a 00:08 timer on top"
              loading="eager" fetchpriority="high" decoding="async">
       </div>
     </div>
@@ -99,9 +99,9 @@
   <section class="band accent-red" id="replay">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-02-replay.webp"
+        <img src="shot-v3-03-replay.webp"
              width="1080" height="1920"
-             alt="Saved-script list screen showing two saved scripts named Dragon Realm Script and Draw Smiley Face, plus an Add script button"
+             alt="The Scripts list with three saved scripts, Dragon Realm Script, Draw Smiley Face, and Daily Check-in, plus an Add script button"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
@@ -115,12 +115,31 @@
 
   <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
 
-  <section class="band accent-orange reverse" id="natural-playback">
+  <section class="band accent-orange reverse" id="search">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-03-natural-playback.webp"
+        <img src="shot-v3-04-search.webp"
              width="1080" height="1920"
-             alt="Natural Playback settings screen with overall intensity set to 6 of 10 labeled Natural, four live readouts for tap spread, timing, extra pauses and gesture length, and a scatter preview plot comparing recorded and humanized taps"
+             alt="The search field with the word dragon, showing one matching script and a list of matching settings"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Search &middot; new in v3.0</p>
+        <h2 class="band-h2"><span>One search box</span> <span class="accent-line">finds scripts, settings, and help.</span></h2>
+        <div class="rule"></div>
+        <p>Type a few letters at the top of Home. Touch Recorder shows the matching scripts and the matching settings together, so you go straight to the script or the setting you want.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange" id="natural-playback">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-v3-07-running.webp"
+             width="1080" height="1920"
+             alt="A script that plays on a game screen, with tap circles and a status card that shows Executing and 7 of 50 runs"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
@@ -128,20 +147,20 @@
         <h2 class="band-h2"><span>Natural Playback varies every tap</span> <span class="accent-line">so replays never look identical.</span></h2>
         <div class="rule"></div>
         <p>Natural Playback is a built-in randomizer: it randomizes where each tap lands, adds a random delay before the next one, and varies the interval between gestures, so every replay reads as human-like instead of robotic. A master toggle and a single Overall intensity slider, 0&ndash;10, named Off, Light, Natural, Strong, and Heavy, control how much variation gets randomized in.</p>
-        <p>Four live readouts show what the slider is doing: tap spread in dp, timing in ms, extra pauses as a percent, and gesture length as a percent. A Preview panel with Scatter and Simulate tabs plots recorded taps and swipes next to the humanized version before you commit.</p>
-        <p>Overall intensity is free for everyone. Splitting the randomizer into four independent dials &mdash; tap position, timing, press &amp; swipe length, and swipe shape &mdash; is a Premium fine-tuning option for anyone who wants tighter control over how human-like the replay feels.</p>
+        <p>Natural Playback shows how much your taps, timing, and pauses will vary at the intensity you pick.</p>
+        <p>Overall intensity is free for everyone. Splitting the randomizer into four independent dials &mdash; tap position, timing, press &amp; swipe length, and swipe shape &mdash; is a VIP fine-tuning option for anyone who wants tighter control over how human-like the replay feels.</p>
       </div>
     </div>
   </section>
 
   <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
 
-  <section class="band accent-orange" id="merge">
+  <section class="band accent-orange reverse" id="merge">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-05-merge.webp"
+        <img src="shot-v3-05-merge.webp"
              width="1080" height="1920"
-             alt="Merge editor combining two saved scripts into one routine named Script Combination, with loop mode, per-script speed and delay settings, and a '2 to 1 scripts merged' confirmation callout"
+             alt="The New merge screen for a routine named Morning Routine, with three scripts picked and a '3 to 1 scripts merged' callout"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
@@ -155,12 +174,12 @@
 
   <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
 
-  <section class="band accent-orange reverse" id="live-control">
+  <section class="band accent-orange" id="live-control">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-06-live-control.webp"
+        <img src="shot-v3-06-speed.webp"
              width="1080" height="1920"
-             alt="Speed sheet open over a live home screen, showing a playback speed slider set to 1x with a range from 0.25x to 20x"
+             alt="The Edit script sheet with the Speed card set to 2x on a 0.25x to 20x slider, and Until stopped turned on"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
@@ -172,42 +191,21 @@
     </div>
   </section>
 
-  <div class="horizon accent-amber" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
 
-  <section class="band accent-amber" id="app-aware">
+  <section class="band accent-orange reverse" id="language">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-04-app-aware.webp"
+        <img src="shot-v3-08-language.webp"
              width="1080" height="1920"
-             alt="Touch timeline screen grouped by app, showing a Chrome step group with a callout reading 'Fires only when Chrome opens'"
+             alt="The Language sheet with English, Korean, and French choices, and the note that floating windows switch too"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
-        <p class="vip-chip">VIP feature</p>
-        <p class="kicker">App-Aware Playback</p>
-        <h2 class="band-h2"><span>Touch Recorder waits</span> <span class="accent-line">for the right app to open before it taps.</span></h2>
+        <p class="kicker">Language &middot; new in v3.0</p>
+        <h2 class="band-h2"><span>English, Korean, and French</span> <span class="accent-line">in the app and in the floating windows.</span></h2>
         <div class="rule"></div>
-        <p>Tag any step to a specific app. Playback pauses until that app is in front and loaded, then continues &mdash; and stops the run if the app never shows up. The Touch timeline lists every step grouped by the app it was captured in, so you can see and edit the app-lock per step.</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="horizon accent-amber" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
-
-  <section class="band accent-amber reverse" id="safety">
-    <div class="band-grid">
-      <div class="poster-col">
-        <img src="shot-07-safety.webp"
-             width="1080" height="1920"
-             alt="Auto-stop conditions screen listing No Internet Connection, Battery Level, and Screen Off cards, each labeled PRO with None, Stop, and Stop plus Lock options"
-             loading="lazy" decoding="async">
-      </div>
-      <div class="copy-col">
-        <p class="vip-chip">VIP feature</p>
-        <p class="kicker">Playback safety</p>
-        <h2 class="band-h2"><span>Auto-stop rules protect the phone</span> <span class="accent-line">on low battery, lost connection, or a dark screen.</span></h2>
-        <div class="rule"></div>
-        <p>Three independent conditions, each with the same three choices &mdash; None, Stop, or Stop + Lock: no internet connection, battery below a percentage you set, and screen off. A status strip on screen shows which rules are armed and the live battery reading while a script runs unattended.</p>
+        <p>Pick a language in More, or keep Auto to use the language of your phone. The floating windows change language with the app.</p>
       </div>
     </div>
   </section>
@@ -226,11 +224,13 @@
           <li>Each recording stores its own playback speed and wait-between-repeats in a local database on the device.</li>
           <li>Adjust speed &mdash; 0.25x to 20x &mdash; and repeat count live, mid-playback, with no restart.</li>
           <li>Floating controls (Play, Stop, Edit, switch to record) stay on top of any app: 48dp targets, drag anywhere.</li>
-          <li>Live tap-count and elapsed-time readout, plus a built-in routine-length calculator.</li>
+          <li>One search box finds scripts, settings, and help.</li>
+          <li>Layouts for phones, tablets, and landscape.</li>
+          <li>English, Korean, and French.</li>
           <li>Script catalog holds up to 1,000 saved recordings and merged routines.</li>
           <li>Runs on the Android Accessibility dispatch API &mdash; the only way to inject touches without root on stock Android.</li>
           <li>Recordings never leave the device. No gesture data is uploaded or sold.</li>
-          <li>Dark theme throughout, with a short onboarding tour on first run only.</li>
+          <li>Dark theme throughout, with short welcome slides on first run only.</li>
           <li>Notification shows recording or playback status, as required on Android 13 and up.</li>
         </ul>
       </div>
@@ -240,10 +240,10 @@
   <section class="section text-section" id="premium">
     <div class="shell text-shell">
       <div class="text-head">
-        <p class="kicker">Premium</p>
-        <h2 class="section-h2">Premium</h2>
-        <p class="lede">Free build runs with ads. Premium adds smart stop rules that protect the phone, App-Aware Playback, fine-tuned Natural Playback, and removes every ad in the app.</p>
-        <div class="premium-tiers" aria-label="Premium plans">
+        <p class="kicker">VIP</p>
+        <h2 class="section-h2">VIP</h2>
+        <p class="lede">Free build runs with ads. VIP adds smart stop rules that protect the phone, App-Aware Playback, fine-tuned Natural Playback, and removes every ad in the app.</p>
+        <div class="premium-tiers" aria-label="VIP plans">
           <span>Weekly</span>
           <span>Monthly</span>
           <span>Yearly</span>
@@ -288,9 +288,14 @@
             <span class="perm-desc">Shows a small status while a recording is playing.</span>
             <span class="perm-why">Foreground-service notification. Required by Android 13+.</span>
           </li>
+          <li class="perm">
+            <span class="perm-name">Usage Access <em>optional</em></span>
+            <span class="perm-desc">Powers App-Aware Playback and the app labels in the Touch timeline.</span>
+            <span class="perm-why">The app works without it. App names stay on the device.</span>
+          </li>
           <li class="perm gold">
             <span class="perm-name">Device Admin <em>optional</em></span>
-            <span class="perm-desc">Used only with the &quot;stop and lock&quot; rule (Premium).</span>
+            <span class="perm-desc">Used only with the &quot;stop and lock&quot; rule (VIP).</span>
             <span class="perm-why">Locks screen via DevicePolicyManager when a stop rule fires.</span>
           </li>
         </ul>
@@ -301,9 +306,9 @@
   <section class="section text-section" id="whats-new">
     <div class="shell">
       <p class="kicker">What's new</p>
-      <h2 class="section-h2">What's new in v2.4.1.</h2>
-      <p class="lede">v2.4.1 is a stability release. It fixes a crash that could happen right as a recording started, and a separate crash that could occur during playback of a merged script.</p>
-      <p class="lede">v2.4.0 shipped the bigger update: Natural Playback, the human-like tap variation described above, plus a cleaner, simplified playback menu.</p>
+      <h2 class="section-h2">What's new in v3.0.0.</h2>
+      <p class="lede">Version 3.0.0 is a fresh design. One search box finds scripts, settings, and help. Tablets and landscape get their own layouts, and the app now speaks Korean and French.</p>
+      <p class="lede">Your taps play the same as before, and your saved scripts stay.</p>
     </div>
   </section>
 
@@ -312,16 +317,16 @@
   <section class="band final accent-red" id="install">
     <div class="band-grid final-grid">
       <div class="poster-col">
-        <img src="shot-08-get-started.webp"
+        <img src="shot-v3-01-main.webp"
              width="1080" height="1920"
-             alt="Touch Recorder app icon above an Install free button and the line 'No root, No PC, Android 7+'"
+             alt="The redesigned Touch Recorder Home screen with search, your plan, and the Record script and Merge scripts cards"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
         <p class="kicker">Install</p>
         <h2 class="band-h2"><span>Install Touch Recorder free</span> <span class="accent-line">and start automating taps today.</span></h2>
         <div class="rule"></div>
-        <p>Free, with optional Premium. Android 7.0 and up.</p>
+        <p>Free, with optional VIP. Android 7.0 and up.</p>
         <a class="btn-primary"
            href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat"
            target="_blank" rel="noopener">
@@ -351,7 +356,7 @@
       <span class="sep">&middot;</span>
       <a href="https://play.google.com/store/apps/details?id=com.jhapps.touchrepeat" target="_blank" rel="noopener">play store</a>
     </nav>
-    <div class="footer-copy">&copy; <span id="tr-year">2026</span> J&amp;H Apps &middot; v2.4.1</div>
+    <div class="footer-copy">&copy; <span id="tr-year">2026</span> J&amp;H Apps &middot; v3.0.0</div>
   </div>
 </footer>
 
