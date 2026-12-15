@@ -137,9 +137,9 @@
   <section class="band accent-orange" id="natural-playback">
     <div class="band-grid">
       <div class="poster-col">
-        <img src="shot-v3-07-running.webp"
+        <img src="shot-v4-06-natural.webp"
              width="1080" height="1920"
-             alt="A script that plays on a game screen, with tap circles and a status card that shows Executing and 7 of 50 runs"
+             alt="The Natural play screen with Natural play on, Overall intensity at 5 of 10, and a preview of natural taps and swipes"
              loading="lazy" decoding="async">
       </div>
       <div class="copy-col">
@@ -149,6 +149,46 @@
         <p>Natural Playback is a built-in randomizer: it randomizes where each tap lands, adds a random delay before the next one, and varies the interval between gestures, so every replay reads as human-like instead of robotic. A master toggle and a single Overall intensity slider, 0&ndash;10, named Off, Light, Natural, Strong, and Heavy, control how much variation gets randomized in.</p>
         <p>Natural Playback shows how much your taps, timing, and pauses will vary at the intensity you pick.</p>
         <p>Overall intensity is free for everyone. Splitting the randomizer into four independent dials &mdash; tap position, timing, press &amp; swipe length, and swipe shape &mdash; is a VIP fine-tuning option for anyone who wants tighter control over how human-like the replay feels.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange reverse" id="playback-safety">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-v4-05-safety.webp"
+             width="1080" height="1920"
+             alt="The Playback safety screen with Auto-stop on for No internet, Low battery, and Screen off, and the No internet rule set to Stop + lock after 5 seconds"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">Playback safety &middot; VIP</p>
+        <h2 class="band-h2"><span>Run scripts overnight</span> <span class="accent-line">and stop them when something goes wrong.</span></h2>
+        <div class="rule"></div>
+        <p>Auto-stop watches three things while a script plays: the internet connection, the battery level, and the screen. When the internet drops, the battery falls to the level you set, or the screen turns off, Touch Recorder stops the script after the wait you set.</p>
+        <p>For No internet and Low battery, pick Stop to end the script, or Stop + lock to end it and lock the phone. Screen off always uses Stop. Stop + lock needs Device admin, which you turn on in the same screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="horizon accent-orange" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0,150 C220,190 400,90 720,110 C1040,130 1220,40 1440,70"></svg></div>
+
+  <section class="band accent-orange" id="app-guard">
+    <div class="band-grid">
+      <div class="poster-col">
+        <img src="shot-v4-07-appguard.webp"
+             width="1080" height="1920"
+             alt="The Timeline of a script with App-Guard on and 6 of 6 steps locked to Calculator and Chrome"
+             loading="lazy" decoding="async">
+      </div>
+      <div class="copy-col">
+        <p class="kicker">App-Guard &middot; VIP</p>
+        <h2 class="band-h2"><span>Each step taps only in its own app,</span> <span class="accent-line">so a script never taps the wrong screen.</span></h2>
+        <div class="rule"></div>
+        <p>With the optional Usage Access permission, Touch Recorder remembers which app each step was recorded in. Turn on App-Guard in the Timeline, and a locked step plays only when its app is open: playback waits for the app, then waits for it to load.</p>
+        <p>The default waits are 15 seconds for the app and 5 seconds to load. You can change them for the whole script or for one step.</p>
       </div>
     </div>
   </section>
@@ -242,7 +282,7 @@
       <div class="text-head">
         <p class="kicker">VIP</p>
         <h2 class="section-h2">VIP</h2>
-        <p class="lede">Free build runs with ads. VIP adds smart stop rules that protect the phone, App-Aware Playback, fine-tuned Natural Playback, and removes every ad in the app.</p>
+        <p class="lede">Free build runs with ads. VIP adds smart stop rules that protect the phone, App-Guard, fine-tuned Natural Playback, and removes every ad in the app.</p>
         <div class="premium-tiers" aria-label="VIP plans">
           <span>Weekly</span>
           <span>Monthly</span>
@@ -252,9 +292,9 @@
       </div>
       <div class="text-body">
         <ul class="feat-list">
-          <li>Stop on low battery, when offline, or when the screen turns off &mdash; each with an optional screen-lock.</li>
+          <li>Stop on low battery, when offline, or when the screen turns off &mdash; with an optional screen-lock for offline and low battery.</li>
           <li>On-screen status strip showing which stop rules are active and the live battery reading.</li>
-          <li>App-Aware Playback: tag steps to apps, wait for load, stop on no-show.</li>
+          <li>App-Guard: tag steps to apps, wait for load, stop on no-show.</li>
           <li>Touch timeline: see and edit every step, grouped by the app it was captured in.</li>
           <li>Fine-tune Natural Playback across four independent 0&ndash;10 dials instead of one combined slider.</li>
           <li>No ads anywhere &mdash; every banner, interstitial, and rewarded prompt removed.</li>
@@ -290,7 +330,7 @@
           </li>
           <li class="perm">
             <span class="perm-name">Usage Access <em>optional</em></span>
-            <span class="perm-desc">Powers App-Aware Playback and the app labels in the Touch timeline.</span>
+            <span class="perm-desc">Powers App-Guard and the app labels in the Touch timeline.</span>
             <span class="perm-why">The app works without it. App names stay on the device.</span>
           </li>
           <li class="perm gold">
